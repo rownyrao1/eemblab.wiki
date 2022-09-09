@@ -1,3 +1,0 @@
-Home
-Final
-Research
